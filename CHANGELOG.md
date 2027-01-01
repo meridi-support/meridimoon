@@ -1,5 +1,8 @@
 # 🌙 MeridiMoon CHANGELOG
 
+## v1.0.2 — 2027-01-01
+- 追加：トップページの「つながり」に ☀️ MeridiSun への入口（Added a link to ☀️ MeridiSun）
+
 ## v1.0.1 — 2026-12-29
 - 追加：ブラウザのタブに 🌙 のファビコン（Added a 🌙 favicon to the browser tab）
 
